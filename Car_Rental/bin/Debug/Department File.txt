@@ -1,0 +1,3 @@
+Sales Department,40,1
+Human resurces depart,50,3
+manager department,70,0

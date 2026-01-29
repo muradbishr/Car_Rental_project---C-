@@ -1,0 +1,12 @@
+TOYOTA CAMRY,10,Sedan,2022,20254013,100,Available
+FORD EXPLORER,20,SUV,2021,22405023,80,Available
+Volkswagen Golf,30,Sport Car,2022,60556033,150,Available
+Mercedes-Benz S-Class,40,Luxury,2023,80707043,200,Available
+HONDA Civic,50,Compact,2021,90549754,120,Available
+Jeep Wrangler,60,SUV,2022,54796522,140,Available
+BMW Z4,70,Convertible,2023,889954621,200,Available
+Tesla Model 3,80,Electric,2023,55664978,100,Available
+Rolls-Royce Ghost,90,Luxury,2023,105552244,1000,Available
+Porsche 911,100,Sport Car,2022,1256874,250,Available
+Lamborghini Aventador,110,Luxury,2023,15468754,1500,Available
+Ferrari 488 GTB,120,Sport car,2022,88954699,1000,Available
